@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V7hu98Hr0B0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gabriel Ângelo\\.vscode\\una-sdm-lista-09\\una-sdm-lista-09.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gabriel Ângelo\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\Gabriel Ângelo\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
